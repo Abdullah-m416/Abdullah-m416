@@ -109,7 +109,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullah-m416&bg_color=050505&color=FFCC00&line=FF4500&point=FFFFFF&area=true&hide_border=false&border_color=FF4500" alt="Contribution activity graph" width="100%" />
+<img src="https://ghchart.rshah.org/FF4500/Abdullah-m416" alt="Contribution calendar" width="100%" />
 
 </div>
 
